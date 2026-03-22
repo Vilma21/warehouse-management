@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="
+          http://www.liquibase.org/xml/ns/dbchangelog
+          https://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-latest.xsd">
+
+    <changeSet id="014-insert-period-scheduling-option" author="Vilma Shembitraku">
+        <insert tableName="system_option">
+            <column name="code" value="PERIOD_SCHEDULING_OPTION"/>
+            <column name="value" value="7"/>
+            <column name="description" value="Period scheduling option"/>
+            <column name="active" valueBoolean="true"/>
+            <column name="updated_at" valueDate="CURRENT_TIMESTAMP"/>
+            <column name="updated_by" value="system"/>
+        </insert>
+    </changeSet>
+
+</databaseChangeLog>

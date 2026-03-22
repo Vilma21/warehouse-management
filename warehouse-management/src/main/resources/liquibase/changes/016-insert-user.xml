@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="
+          http://www.liquibase.org/xml/ns/dbchangelog
+          https://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-latest.xsd">
+
+    <changeSet id="016-insert-user" author="Vilma Shembitraku">
+        <insert tableName="users">
+            <column name="username" value="vilma"/>
+            <column name="password" value="$2a$10$Lnkc4A7iCFIT1Y6jdLEam.4GAY181n7uqOkHb.Ultgzw6GwYeboI2"/>
+            <column name="email" value="vilma.shembitraku@gmail.com"/>
+            <column name="enabled" valueBoolean="true"/>
+        </insert>
+    </changeSet>
+
+</databaseChangeLog>

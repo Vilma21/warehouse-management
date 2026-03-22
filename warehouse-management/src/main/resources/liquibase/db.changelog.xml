@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="
+          http://www.liquibase.org/xml/ns/dbchangelog
+          https://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-latest.xsd">
+
+    <include file="liquibase/changes/001-create-users.xml"/>
+    <include file="liquibase/changes/002-create-roles.xml"/>
+    <include file="liquibase/changes/003-create-user-roles.xml"/>
+    <include file="liquibase/changes/004-create-items.xml"/>
+    <include file="liquibase/changes/005-create-trucks.xml"/>
+    <include file="liquibase/changes/006-create-orders.xml"/>
+    <include file="liquibase/changes/007-create-order-items.xml"/>
+    <include file="liquibase/changes/008-create-deliveries.xml"/>
+    <include file="liquibase/changes/009-create-delivery-trucks.xml"/>
+    <include file="liquibase/changes/010-create-delivery-orders.xml"/>
+    <include file="liquibase/changes/011-create-users-session.xml"/>
+    <include file="liquibase/changes/012-create-password-reset-tokens.xml"/>
+    <include file="liquibase/changes/013-create-system-option.xml"/>
+    <include file="liquibase/changes/014-insert-period-scheduling-option.xml"/>
+    <include file="liquibase/changes/015-insert-default-roles.xml"/>
+    <include file="liquibase/changes/016-insert-user.xml"/>
+    <include file="liquibase/changes/017-insert-user-role.xml"/>
+
+</databaseChangeLog>

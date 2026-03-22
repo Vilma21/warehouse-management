@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="
+          http://www.liquibase.org/xml/ns/dbchangelog
+          https://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-latest.xsd">
+
+    <changeSet id="010-create-delivery-orders" author="Vilma Shembitraku">
+        <createTable tableName="delivery_orders">
+            <column name="id" type="BIGSERIAL">
+                <constraints primaryKey="true" nullable="false"/>
+            </column>
+
+            <column name="delivery_id" type="BIGINT">
+                <constraints nullable="false"/>
+            </column>
+
+            <column name="order_id" type="BIGINT">
+                <constraints nullable="false"/>
+            </column>
+        </createTable>
+
+        <addForeignKeyConstraint
+                baseTableName="delivery_orders"
+                baseColumnNames="delivery_id"
+                constraintName="fk_delivery_orders_delivery"
+                referencedTableName="deliveries"
+                referencedColumnNames="id"/>
+
+        <addForeignKeyConstraint
+                baseTableName="delivery_orders"
+                baseColumnNames="order_id"
+                constraintName="fk_delivery_orders_order"
+                referencedTableName="orders"
+                referencedColumnNames="id"/>
+
+        <addUniqueConstraint
+                tableName="delivery_orders"
+                columnNames="order_id"
+                constraintName="uk_delivery_orders_order_id"/>
+
+        <createIndex
+                tableName="delivery_orders"
+                indexName="idx_delivery_orders_delivery_id">
+            <column name="delivery_id"/>
+        </createIndex>
+    </changeSet>
+
+</databaseChangeLog>

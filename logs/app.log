@@ -1,0 +1,119 @@
+2026-03-22 07:32:30.458 INFO  [background-preinit] o.h.v.i.u.Version - HV000001: Hibernate Validator 8.0.3.Final
+2026-03-22 07:32:30.670 INFO  [main] c.w.w.WarehouseManagementApplication - Starting WarehouseManagementApplication using Java 21.0.9 with PID 6480 (C:\Users\User\Desktop\warehouse-management\warehouse-management\target\classes started by User in C:\Users\User\Desktop\warehouse-management)
+2026-03-22 07:32:30.692 INFO  [main] c.w.w.WarehouseManagementApplication - No active profile set, falling back to 1 default profile: "default"
+2026-03-22 07:32:34.389 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-03-22 07:32:34.814 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 368 ms. Found 10 JPA repository interfaces.
+2026-03-22 07:32:37.067 INFO  [main] o.s.b.w.e.t.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-03-22 07:32:37.240 INFO  [main] o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 6368 ms
+2026-03-22 07:32:37.720 INFO  [main] c.z.h.HikariDataSource - HikariPool-1 - Starting...
+2026-03-22 07:32:38.086 INFO  [main] c.z.h.p.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@202f054f
+2026-03-22 07:32:38.089 INFO  [main] c.z.h.HikariDataSource - HikariPool-1 - Start completed.
+2026-03-22 08:16:42.935 INFO  [background-preinit] o.h.v.i.u.Version - HV000001: Hibernate Validator 8.0.3.Final
+2026-03-22 08:16:43.196 INFO  [main] c.w.w.WarehouseManagementApplication - Starting WarehouseManagementApplication using Java 21.0.9 with PID 8916 (C:\Users\User\Desktop\warehouse-management\warehouse-management\target\classes started by User in C:\Users\User\Desktop\warehouse-management)
+2026-03-22 08:16:43.218 INFO  [main] c.w.w.WarehouseManagementApplication - No active profile set, falling back to 1 default profile: "default"
+2026-03-22 08:16:47.276 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-03-22 08:16:47.511 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 211 ms. Found 10 JPA repository interfaces.
+2026-03-22 08:16:50.852 INFO  [main] o.s.b.w.e.t.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-03-22 08:16:50.912 INFO  [main] o.a.c.h.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-03-22 08:16:50.922 INFO  [main] o.a.c.c.StandardService - Starting service [Tomcat]
+2026-03-22 08:16:50.923 INFO  [main] o.a.c.c.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.52]
+2026-03-22 08:16:51.209 INFO  [main] o.a.c.c.C.[.[.[/] - Initializing Spring embedded WebApplicationContext
+2026-03-22 08:16:51.214 INFO  [main] o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 7776 ms
+2026-03-22 08:16:51.868 INFO  [main] c.z.h.HikariDataSource - HikariPool-1 - Starting...
+2026-03-22 08:16:52.384 INFO  [main] c.z.h.p.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@63cf578f
+2026-03-22 08:16:52.386 INFO  [main] c.z.h.HikariDataSource - HikariPool-1 - Start completed.
+2026-03-22 08:16:53.023 INFO  [main] l.database - Set default schema name to public
+2026-03-22 08:16:55.059 INFO  [main] l.changelog - Reading from public.databasechangelog
+2026-03-22 08:16:55.862 INFO  [main] l.ui - Database is up to date, no changesets to execute
+2026-03-22 08:16:55.865 INFO  [main] l.changelog - Reading from public.databasechangelog
+2026-03-22 08:16:55.899 INFO  [main] l.util - UPDATE SUMMARY
+2026-03-22 08:16:55.899 INFO  [main] l.util - Run:                          0
+2026-03-22 08:16:55.900 INFO  [main] l.util - Previously run:              17
+2026-03-22 08:16:55.900 INFO  [main] l.util - Filtered out:                 0
+2026-03-22 08:16:55.900 INFO  [main] l.util - -------------------------------
+2026-03-22 08:16:55.900 INFO  [main] l.util - Total change sets:           17
+2026-03-22 08:16:55.902 INFO  [main] l.util - Update summary generated
+2026-03-22 08:16:55.904 INFO  [main] l.command - Command execution complete
+2026-03-22 08:16:57.673 INFO  [main] o.h.j.i.u.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-03-22 08:16:57.924 INFO  [main] o.h.Version - HHH000412: Hibernate ORM core version 6.6.42.Final
+2026-03-22 08:16:58.023 INFO  [main] o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-03-22 08:16:58.858 INFO  [main] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-03-22 08:16:59.128 INFO  [main] o.h.o.c.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 18.1
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-03-22 08:17:00.878 INFO  [main] o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-03-22 08:17:00.943 INFO  [main] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-03-22 08:17:01.459 INFO  [main] o.s.d.j.r.q.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-03-22 08:17:04.470 INFO  [main] o.s.s.c.a.a.c.InitializeAuthenticationProviderBeanManagerConfigurer$InitializeAuthenticationProviderManagerConfigurer - Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2026-03-22 08:17:04.483 WARN  [main] o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2026-03-22 08:17:06.391 WARN  [main] o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-03-22 08:17:08.813 INFO  [main] o.a.c.h.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-03-22 08:17:08.874 INFO  [main] o.s.b.w.e.t.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-03-22 08:17:08.913 INFO  [main] c.w.w.WarehouseManagementApplication - Started WarehouseManagementApplication in 27.103 seconds (process running for 28.37)
+2026-03-22 08:17:08.923 WARN  [main] o.s.c.e.SpringDocAppInitializer - SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-03-22 08:17:08.924 WARN  [main] o.s.c.e.SpringDocAppInitializer - SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-03-22 08:17:08.925 INFO  [main] c.w.w.WarehouseManagementApplication - Warehouse Management application started successfully
+2026-03-22 08:17:39.575 INFO  [http-nio-8080-exec-1] o.a.c.c.C.[.[.[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-22 08:17:39.576 INFO  [http-nio-8080-exec-1] o.s.w.s.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-03-22 08:17:39.581 INFO  [http-nio-8080-exec-1] o.s.w.s.DispatcherServlet - Completed initialization in 5 ms
+2026-03-22 08:17:42.756 INFO  [http-nio-8080-exec-8] o.s.a.AbstractOpenApiResource - Init duration for springdoc-openapi is: 2113 ms
+2026-03-22 08:18:06.287 WARN  [http-nio-8080-exec-8] c.w.w.s.JwtAuthenticationFilter - JWT processing failed for path=/api/auth/login: JWT expired 16646285 milliseconds ago at 2026-03-22T02:40:40.000Z. Current time: 2026-03-22T07:18:06.285Z. Allowed clock skew: 0 milliseconds.
+2026-03-22 08:18:06.287 WARN  [http-nio-8080-exec-8] c.w.w.e.RestAuthenticationEntryPoint - Unauthorized request. Path: /api/auth/login, message: Invalid JWT token
+2026-03-22 08:18:11.862 WARN  [http-nio-8080-exec-9] c.w.w.s.JwtAuthenticationFilter - JWT processing failed for path=/api/auth/login: JWT expired 16651862 milliseconds ago at 2026-03-22T02:40:40.000Z. Current time: 2026-03-22T07:18:11.862Z. Allowed clock skew: 0 milliseconds.
+2026-03-22 08:18:11.862 WARN  [http-nio-8080-exec-9] c.w.w.e.RestAuthenticationEntryPoint - Unauthorized request. Path: /api/auth/login, message: Invalid JWT token
+2026-03-22 08:18:16.312 WARN  [http-nio-8080-exec-1] c.w.w.s.JwtAuthenticationFilter - JWT processing failed for path=/api/auth/login: JWT expired 16656312 milliseconds ago at 2026-03-22T02:40:40.000Z. Current time: 2026-03-22T07:18:16.312Z. Allowed clock skew: 0 milliseconds.
+2026-03-22 08:18:16.312 WARN  [http-nio-8080-exec-1] c.w.w.e.RestAuthenticationEntryPoint - Unauthorized request. Path: /api/auth/login, message: Invalid JWT token
+2026-03-22 08:18:43.884 WARN  [http-nio-8080-exec-10] c.w.w.s.JwtAuthenticationFilter - JWT processing failed for path=/api/auth/login: JWT expired 16683880 milliseconds ago at 2026-03-22T02:40:40.000Z. Current time: 2026-03-22T07:18:43.880Z. Allowed clock skew: 0 milliseconds.
+2026-03-22 08:18:43.888 WARN  [http-nio-8080-exec-10] c.w.w.e.RestAuthenticationEntryPoint - Unauthorized request. Path: /api/auth/login, message: Invalid JWT token
+2026-03-22 08:21:48.401 INFO  [http-nio-8080-exec-9] c.w.w.s.s.AuthServiceImpl - Login attempt for username=vilma
+2026-03-22 08:21:49.258 WARN  [http-nio-8080-exec-9] c.w.w.s.s.AuthServiceImpl - Login failed for username=vilma: Bad credentials
+2026-03-22 08:31:54.038 INFO  [http-nio-8080-exec-10] c.w.w.s.s.AuthServiceImpl - Login attempt for username=vilma
+2026-03-22 08:31:54.288 WARN  [http-nio-8080-exec-10] c.w.w.s.s.AuthServiceImpl - Login failed for username=vilma: Bad credentials
+2026-03-22 08:35:17.048 INFO  [http-nio-8080-exec-5] c.w.w.s.s.AuthServiceImpl - Login attempt for username=vilma
+2026-03-22 08:35:17.130 WARN  [http-nio-8080-exec-5] c.w.w.s.s.AuthServiceImpl - Login failed for username=vilma: Bad credentials
+2026-03-22 08:35:22.568 INFO  [http-nio-8080-exec-6] c.w.w.s.s.AuthServiceImpl - Login attempt for username=vilma
+2026-03-22 08:35:22.647 WARN  [http-nio-8080-exec-6] c.w.w.s.s.AuthServiceImpl - Login failed for username=vilma: Bad credentials
+2026-03-22 08:36:04.376 INFO  [http-nio-8080-exec-7] c.w.w.s.s.AuthServiceImpl - Login attempt for username=vilma
+2026-03-22 08:36:04.457 WARN  [http-nio-8080-exec-7] c.w.w.s.s.AuthServiceImpl - Login failed for username=vilma: Bad credentials
+2026-03-22 08:37:08.732 INFO  [http-nio-8080-exec-1] c.w.w.s.s.AuthServiceImpl - Login attempt for username=vilma
+2026-03-22 08:37:08.898 WARN  [http-nio-8080-exec-1] c.w.w.s.s.AuthServiceImpl - Login failed for username=vilma: Bad credentials
+2026-03-22 08:37:48.923 INFO  [http-nio-8080-exec-4] c.w.w.s.s.AuthServiceImpl - Login attempt for username=vilma
+2026-03-22 08:37:48.993 WARN  [http-nio-8080-exec-4] c.w.w.s.s.AuthServiceImpl - Login failed for username=vilma: Bad credentials
+2026-03-22 08:41:13.365 INFO  [http-nio-8080-exec-2] c.w.w.s.s.AuthServiceImpl - Login attempt for username=vilma
+2026-03-22 08:41:13.457 WARN  [http-nio-8080-exec-2] c.w.w.s.s.AuthServiceImpl - Login failed for username=vilma: Bad credentials
+2026-03-22 08:44:26.153 INFO  [http-nio-8080-exec-6] c.w.w.s.s.PasswordResetServiceImpl - Password reset requested for email=v***@gmail.com
+2026-03-22 08:44:26.672 INFO  [http-nio-8080-exec-6] c.w.w.s.s.PasswordResetServiceImpl - Password reset token created for userId=1, expiresInMinutes=15
+2026-03-22 08:44:26.672 INFO  [http-nio-8080-exec-6] c.w.w.s.s.EmailServiceImpl - Sending password reset email to=vilma.shembitraku@gmail.com
+2026-03-22 08:44:26.675 INFO  [http-nio-8080-exec-6] c.w.w.s.s.EmailServiceImpl - Password reset email sent successfully to=vilma.shembitraku@gmail.com
+2026-03-22 08:44:28.571 INFO  [http-nio-8080-exec-6] c.w.w.s.s.PasswordResetServiceImpl - Password reset email sent to userId=1, email=v***@gmail.com
+2026-03-22 08:46:05.872 INFO  [http-nio-8080-exec-1] c.w.w.s.s.PasswordResetServiceImpl - Password reset attempt started
+2026-03-22 08:46:06.196 INFO  [http-nio-8080-exec-1] c.w.w.s.s.PasswordResetServiceImpl - Resetting password for userId=1, email=v***@gmail.com
+2026-03-22 08:46:06.384 INFO  [http-nio-8080-exec-1] c.w.w.s.s.PasswordResetServiceImpl - Password reset completed successfully for userId=1
+2026-03-22 08:46:21.354 INFO  [http-nio-8080-exec-4] c.w.w.s.s.AuthServiceImpl - Login attempt for username=vilma
+2026-03-22 08:46:21.479 INFO  [http-nio-8080-exec-4] c.w.w.s.s.SessionServiceImpl - Creating session for username=vilma, expiresAt=2026-03-22T15:46:21.472997200Z
+2026-03-22 08:46:21.502 INFO  [http-nio-8080-exec-4] c.w.w.s.s.SessionServiceImpl - Session created successfully. sessionId=c79ccde8-b255-4cc2-a01b-07e25b139a78, username=vilma
+2026-03-22 08:46:21.646 INFO  [http-nio-8080-exec-4] c.w.w.s.s.AuthServiceImpl - Login successful for username=vilma
+2026-03-22 08:47:18.312 INFO  [http-nio-8080-exec-10] c.w.w.s.s.AuthServiceImpl - Login attempt for username=lola
+2026-03-22 08:47:18.394 WARN  [http-nio-8080-exec-10] c.w.w.s.s.AuthServiceImpl - Login failed for username=lola: Bad credentials
+2026-03-22 08:47:37.071 INFO  [http-nio-8080-exec-3] c.w.w.s.s.AuthServiceImpl - Login attempt for username=sara
+2026-03-22 08:47:37.166 INFO  [http-nio-8080-exec-3] c.w.w.s.s.SessionServiceImpl - Creating session for username=sara, expiresAt=2026-03-22T15:47:37.165104Z
+2026-03-22 08:47:37.174 INFO  [http-nio-8080-exec-3] c.w.w.s.s.SessionServiceImpl - Session created successfully. sessionId=d39ecdcc-b00b-4c9a-8301-f507da0ed905, username=sara
+2026-03-22 08:47:37.181 INFO  [http-nio-8080-exec-3] c.w.w.s.s.AuthServiceImpl - Login successful for username=sara
+2026-03-22 08:48:17.948 INFO  [http-nio-8080-exec-2] c.w.w.s.s.AuthServiceImpl - Login attempt for username=erjola
+2026-03-22 08:48:18.023 INFO  [http-nio-8080-exec-2] c.w.w.s.s.SessionServiceImpl - Creating session for username=erjola, expiresAt=2026-03-22T15:48:18.023055700Z
+2026-03-22 08:48:18.054 INFO  [http-nio-8080-exec-2] c.w.w.s.s.SessionServiceImpl - Session created successfully. sessionId=35510c79-afcf-4ae6-a5d1-70e43a040df7, username=erjola
+2026-03-22 08:48:18.057 INFO  [http-nio-8080-exec-2] c.w.w.s.s.AuthServiceImpl - Login successful for username=erjola
+2026-03-22 08:48:30.437 INFO  [http-nio-8080-exec-5] c.w.w.s.s.AuthServiceImpl - Login attempt for username=sara
+2026-03-22 08:48:30.522 INFO  [http-nio-8080-exec-5] c.w.w.s.s.SessionServiceImpl - Creating session for username=sara, expiresAt=2026-03-22T15:48:30.522337900Z
+2026-03-22 08:48:30.524 INFO  [http-nio-8080-exec-5] c.w.w.s.s.SessionServiceImpl - Session created successfully. sessionId=4a73e8b2-21f7-4ffe-96e3-a6f6be16d11b, username=sara
+2026-03-22 08:48:30.524 INFO  [http-nio-8080-exec-5] c.w.w.s.s.AuthServiceImpl - Login successful for username=sara
+2026-03-22 09:00:05.424 INFO  [SpringApplicationShutdownHook] o.s.b.w.e.t.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-03-22 09:00:05.484 INFO  [tomcat-shutdown] o.s.b.w.e.t.GracefulShutdown - Graceful shutdown complete
+2026-03-22 09:00:05.551 INFO  [SpringApplicationShutdownHook] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-03-22 09:00:05.622 INFO  [SpringApplicationShutdownHook] c.z.h.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-03-22 09:00:05.652 INFO  [SpringApplicationShutdownHook] c.z.h.HikariDataSource - HikariPool-1 - Shutdown completed.
